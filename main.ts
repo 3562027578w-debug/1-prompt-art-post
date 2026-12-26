@@ -1,7 +1,8 @@
 // 1 Prompt Art entry runner (Node 22, standard library only).
 // The entry is the X post named in POST.json; this program validates that
 // address and copies POST.json to the output directory for the grader.
-// Nothing written here is scored — the house reads the post itself.
+// Nothing written here is scored — the house reads the post itself, so the
+// only job here is handing in exactly the address POST.json names, unchanged.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
